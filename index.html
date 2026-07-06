@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Home Screen -->
+    <div class="container" id="home-screen">
+
+        <div class="card">
+
+            <h1>Interactive Quiz Application</h1>
+
+            <p class="subtitle">
+                Test your knowledge with multiple choice questions.
+            </p>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Your Name"
+            >
+
+            <button id="start-btn">
+                Start Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Quiz Screen -->
+    <div class="container hidden" id="quiz-screen">
+
+        <div class="quiz-card">
+
+            <!-- Header -->
+            <div class="quiz-header">
+
+                <h2 id="welcome"></h2>
+
+                <div class="score-box">
+                    Score :
+                    <span id="score">0</span>
+                </div>
+
+            </div>
+
+            <!-- Progress -->
+            <div class="progress-container">
+
+                <div id="progress-bar"></div>
+
+            </div>
+
+            <div class="question-count">
+                Question
+                <span id="current-question">1</span>
+                /
+                <span id="total-question">20</span>
+            </div>
+
+            <!-- Timer -->
+            <div class="timer">
+
+                Time Left :
+                <span id="timer">30</span>s
+
+            </div>
+
+            <!-- Question -->
+            <h3 id="question"></h3>
+
+            <!-- Options -->
+            <div id="options"></div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button id="previous-btn">
+                    Previous
+                </button>
+
+                <button id="next-btn">
+                    Next
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Result Screen -->
+    <div class="container hidden" id="result-screen">
+
+        <div class="card">
+
+            <h1>Quiz Completed 🎉</h1>
+
+            <h2 id="result-name"></h2>
+
+            <p>
+                Correct Answers :
+                <span id="correct-answer"></span>
+            </p>
+
+            <p>
+                Wrong Answers :
+                <span id="wrong-answer"></span>
+            </p>
+
+            <p>
+                Final Score :
+                <span id="final-score"></span>
+                /
+                20
+            </p>
+
+            <p>
+                Percentage :
+                <span id="percentage"></span>%
+            </p>
+
+            <h2 id="performance"></h2>
+
+            <button onclick="restartQuiz()">
+                Restart Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
